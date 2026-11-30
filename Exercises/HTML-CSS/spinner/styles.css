@@ -1,0 +1,55 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 25px 25px 25px;
+    grid-template-rows: 25px 25px 25px;
+    grid-template-areas: 
+    "left top top"
+    "left center right"
+    "bottom bottom right";
+}
+
+#left {
+    height: 50px;
+    width: 25px;
+    border-radius: 100px 0 0 100px;
+    background-color: aqua;
+    grid-area: left;
+}
+
+#top {
+    height: 25px;
+    width: 50px;
+    border-radius: 100px 100px 0 0;
+    background-color: orange;
+    grid-area: top;
+}
+
+#center {
+    height: 25px;
+    width: 25px;
+    background-color: grey;
+    grid-area: center;
+}
+
+#right {
+    height: 50px;
+    width: 25px;
+    border-radius: 0 100px 100px 0;    
+    background-color: greenyellow;
+    grid-area: right;
+}
+
+#bottom {
+    height: 25px;
+    width: 50px;
+    border-radius: 0 0 100px 100px;
+    background-color: blueviolet;
+    grid-area: bottom;
+}

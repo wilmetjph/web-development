@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: blueviolet;
+}
+
+#container1 {
+    background-color: yellow;
+    height: 70px;
+    width: 180px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+}
+
+#container2 {
+    background-color: blueviolet;
+    border-radius: 50%;
+    height: 40px;
+    width: 40px;
+    margin-left: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+#lune {
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    display: block;
+    margin-left: 6px;
+    margin-bottom: 6px;
+    box-shadow: -5px 4px 0 1px yellow;
+}
+
