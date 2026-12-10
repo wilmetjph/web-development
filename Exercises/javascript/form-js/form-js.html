@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:beige;
+            min-height: 100vh;
+        }
+        #form {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 5px;
+        }
+        #champs {
+            position: relative;
+        }
+        #champ1 {
+            border: 2px solid grey;
+            height: 25px;
+            width: 200px;
+            padding: 5px 10px;
+            border-radius: 15px;
+        }
+        #champ1:focus {
+            outline: none;
+        }
+        #form label {
+            opacity: 0;
+            transition: all 0.9s ease;
+        }
+        #form:has(#champ1:focus) label {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div id="form">
+        <label for="champ1">Prénom: </label>
+        <input type="search" id="champ1" placeholder="Prénom" autocomplete="off">
+    </div>
+
+    <script>
+        const input = document.querySelector('#champ1');
+        const formu = document.querySelector('#form');
+        const compteur = document.createElement('p');
+        const annulation = document.querySelector('#annulation');
+
+        /*Création et ajout d'un compteur de caractères*/
+        compteur.style.textAlign = 'right';
+        compteur.style.margin = 0;
+        compteur.style.color = 'grey';
+        formu.append(compteur);
+        input.addEventListener('input', (event) => {
+            compteur.textContent = event.target.value.length + '/15 caractères';
+            if (event.target.value.length < 15) {
+                event.target.style.border = '3px solid red';
+            } else {
+                event.target.style.border = '3px solid green';
+            }
+        })
+    </script>
+</body>
+</html>
