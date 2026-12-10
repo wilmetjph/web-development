@@ -4,6 +4,6 @@ A collection of practical exercises completed while learning front-end web devel
 
 ## Technologies
 
-HTML · CSS
+HTML · CSS · JavaScript
 
 [Back to my GitHub profile](https://github.com/wilmetjph)
